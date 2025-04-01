@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200" height="60" viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#3498db"/>
+            <stop offset="100%" stop-color="#2c3e50"/>
+        </linearGradient>
+    </defs>
+    
+    <!-- Fundo do logo (opcional) -->
+    <rect x="0" y="0" width="200" height="60" rx="5" ry="5" fill="transparent"/>
+    
+    <!-- Forma geométrica -->
+    <polygon points="30,15 45,15 50,30 45,45 30,45 25,30" fill="url(#logoGradient)"/>
+    
+    <!-- Texto do logo -->
+    <text x="60" y="35" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#2c3e50">FUTURO</text>
+    
+    <!-- Elemento decorativo -->
+    <line x1="60" y1="40" x2="150" y2="40" stroke="#3498db" stroke-width="2"/>
+    
+    <!-- Slogan pequeno -->
+    <text x="60" y="52" font-family="Arial, sans-serif" font-size="10" fill="#7f8c8d">TECNOLOGIA</text>
+</svg> 

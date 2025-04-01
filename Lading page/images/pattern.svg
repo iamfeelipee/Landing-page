@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <pattern id="smallGrid" width="10" height="10" patternUnits="userSpaceOnUse">
+            <path d="M 10 0 L 0 0 0 10" fill="none" stroke="#3498db" stroke-width="0.5" opacity="0.2"/>
+        </pattern>
+        <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+            <rect width="40" height="40" fill="url(#smallGrid)"/>
+            <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#3498db" stroke-width="1" opacity="0.3"/>
+        </pattern>
+        <linearGradient id="dotGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#3498db"/>
+            <stop offset="100%" stop-color="#2c3e50"/>
+        </linearGradient>
+    </defs>
+    
+    <!-- Fundo com grade -->
+    <rect width="200" height="200" fill="url(#grid)"/>
+    
+    <!-- Círculos decorativos -->
+    <circle cx="40" cy="40" r="3" fill="url(#dotGradient)"/>
+    <circle cx="120" cy="40" r="3" fill="url(#dotGradient)"/>
+    <circle cx="40" cy="120" r="3" fill="url(#dotGradient)"/>
+    <circle cx="120" cy="120" r="3" fill="url(#dotGradient)"/>
+    <circle cx="80" cy="80" r="3" fill="url(#dotGradient)"/>
+    <circle cx="160" cy="80" r="3" fill="url(#dotGradient)"/>
+    <circle cx="80" cy="160" r="3" fill="url(#dotGradient)"/>
+    <circle cx="160" cy="160" r="3" fill="url(#dotGradient)"/>
+    
+    <!-- Linhas diagonais sutis -->
+    <line x1="0" y1="0" x2="200" y2="200" stroke="#3498db" stroke-width="0.5" opacity="0.1"/>
+    <line x1="200" y1="0" x2="0" y2="200" stroke="#3498db" stroke-width="0.5" opacity="0.1"/>
+</svg> 

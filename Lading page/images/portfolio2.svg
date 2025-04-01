@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="600" height="400" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#9b59b6" stop-opacity="0.1"/>
+            <stop offset="100%" stop-color="#8e44ad" stop-opacity="0.3"/>
+        </linearGradient>
+    </defs>
+    
+    <!-- Fundo -->
+    <rect width="600" height="400" rx="10" ry="10" fill="#f5f5f5"/>
+    
+    <!-- Smartphone mockup -->
+    <g transform="translate(200, 50)">
+        <!-- Phone outline -->
+        <rect x="0" y="0" width="200" height="300" rx="20" ry="20" fill="#2c3e50"/>
+        <rect x="10" y="10" width="180" height="280" rx="10" ry="10" fill="#ecf0f1"/>
+        
+        <!-- Home button -->
+        <circle cx="100" cy="300" r="15" fill="#7f8c8d" stroke="#2c3e50" stroke-width="1"/>
+        
+        <!-- App screen -->
+        <rect x="20" y="30" width="160" height="240" rx="2" ry="2" fill="#ffffff"/>
+        
+        <!-- App header -->
+        <rect x="20" y="30" width="160" height="40" rx="2" ry="2" fill="#3498db"/>
+        <circle cx="40" cy="50" r="8" fill="#ffffff" opacity="0.8"/>
+        <rect x="60" y="46" width="80" height="8" rx="4" ry="4" fill="#ffffff" opacity="0.8"/>
+        
+        <!-- App content -->
+        <rect x="30" y="80" width="140" height="70" rx="4" ry="4" fill="#f0f0f0"/>
+        <rect x="35" y="90" width="60" height="50" rx="2" ry="2" fill="#3498db"/>
+        <rect x="105" y="90" width="60" height="50" rx="2" ry="2" fill="#e74c3c"/>
+        
+        <!-- App list -->
+        <rect x="30" y="160" width="140" height="20" rx="2" ry="2" fill="#f0f0f0"/>
+        <rect x="30" y="190" width="140" height="20" rx="2" ry="2" fill="#f0f0f0"/>
+        <rect x="30" y="220" width="140" height="20" rx="2" ry="2" fill="#f0f0f0"/>
+        
+        <!-- App nav -->
+        <rect x="20" y="270" width="160" height="20" rx="0" ry="0" fill="#f5f5f5"/>
+        <circle cx="50" cy="280" r="5" fill="#3498db"/>
+        <circle cx="100" cy="280" r="5" fill="#3498db"/>
+        <circle cx="150" cy="280" r="5" fill="#3498db"/>
+    </g>
+    
+    <!-- Decorações -->
+    <circle cx="150" cy="150" r="30" fill="#9b59b6" opacity="0.2"/>
+    <circle cx="450" cy="250" r="40" fill="#9b59b6" opacity="0.2"/>
+    
+    <!-- Título -->
+    <text x="300" y="380" font-family="Arial, sans-serif" font-size="20" text-anchor="middle" fill="#2c3e50">Design Mobile</text>
+</svg> 
